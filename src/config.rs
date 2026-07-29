@@ -139,8 +139,8 @@ impl NodeConfig {
     pub fn parse(args: &[String], env: &HashMap<String, String>) -> Result<Self, ConfigError> {
         let (cli, flags) = scan(args);
 
-        let question = resolve_str(&cli, env, "--question", "QUESTION")
-            .ok_or(ConfigError::MissingQuestion)?;
+        let question =
+            resolve_str(&cli, env, "--question", "QUESTION").ok_or(ConfigError::MissingQuestion)?;
         let server_url = resolve_str(&cli, env, "--server-url", "SERVER_URL");
         let window = parse_numeric(&cli, env, "--window", "WINDOW", 5)?;
         let threshold = parse_numeric(&cli, env, "--threshold", "THRESHOLD", 0.5)?;
@@ -176,8 +176,8 @@ impl ServerConfig {
         let (cli, flags) = scan(args);
         let empty = HashMap::new();
 
-        let host = resolve_str(&cli, &empty, "--host", "")
-            .unwrap_or_else(|| "127.0.0.1".to_string());
+        let host =
+            resolve_str(&cli, &empty, "--host", "").unwrap_or_else(|| "127.0.0.1".to_string());
         let port = parse_numeric(&cli, &empty, "--port", "", 8000u16)?;
         let model_id = resolve_str(&cli, &empty, "--model-id", "");
         let mock = flags.contains("--mock");

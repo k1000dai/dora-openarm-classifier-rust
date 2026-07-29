@@ -134,7 +134,10 @@ fn node_invalid_numeric_string_is_an_error() {
 #[test]
 fn node_mock_flag_default_false_no_env_fallback() {
     let cfg = NodeConfig::parse(&args(&["--question", "q"]), &env(&[("MOCK", "true")])).unwrap();
-    assert!(!cfg.mock, "--mock has no env fallback, unlike upstream flags");
+    assert!(
+        !cfg.mock,
+        "--mock has no env fallback, unlike upstream flags"
+    );
 }
 
 // --- ServerConfig ---

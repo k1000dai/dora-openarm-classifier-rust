@@ -29,6 +29,7 @@
 //! `MockScorer` exists strictly for explicit `--mock` test/dry-run use and
 //! is never selected by default.
 
+pub mod config;
 pub mod median;
 pub mod position;
 pub mod verdict;
