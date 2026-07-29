@@ -17,6 +17,7 @@
 //! bundled Python process; `MockScorer` is explicit-opt-in test/dry-run
 //! only and is never selected by default by either binary.
 
+pub mod mock;
 pub mod remote;
 pub mod sidecar;
 
