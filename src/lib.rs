@@ -31,6 +31,7 @@
 
 pub mod arrow_io;
 pub mod config;
+pub mod http_server;
 pub mod median;
 pub mod position;
 pub mod ratelimit;
