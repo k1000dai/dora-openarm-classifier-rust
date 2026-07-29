@@ -28,3 +28,5 @@
 //! bundled Python sidecar process (`SidecarScorer`, see `sidecar/`). A
 //! `MockScorer` exists strictly for explicit `--mock` test/dry-run use and
 //! is never selected by default.
+
+pub mod median;
