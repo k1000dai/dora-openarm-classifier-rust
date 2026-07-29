@@ -1,0 +1,19 @@
+dora-openarm-classifier-rust
+Copyright 2026 Enactic, Inc.
+
+This product includes software developed at Enactic, Inc.
+
+This work is a Rust port of dora-openarm-classifier:
+
+    https://github.com/enactic/dora-openarm-classifier
+
+    Copyright 2026 Enactic, Inc.
+    Licensed under the Apache License, Version 2.0.
+
+The original Python implementation and this port are both licensed under
+the Apache License, Version 2.0. See the LICENSE file for the full terms.
+
+The bundled Python sidecar (sidecar/topreward.py) vendors the TOPReward
+scorer module verbatim from dora-openarm-classifier
+(src/dora_openarm_classifier/topreward.py), unmodified apart from an added
+provenance comment, under the same license.
