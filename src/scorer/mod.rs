@@ -18,6 +18,7 @@
 //! only and is never selected by default by either binary.
 
 pub mod remote;
+pub mod sidecar;
 
 /// The three raw values upstream's `TOPRewardScorer.score()` returns.
 #[derive(Debug, Clone, Copy, PartialEq)]

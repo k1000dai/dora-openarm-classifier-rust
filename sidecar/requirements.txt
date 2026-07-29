@@ -1,0 +1,10 @@
+# Exact dependency surface of the vendored TOPReward scorer, copied from
+# upstream dora-openarm-classifier's pyproject.toml [project.dependencies].
+# Install into whatever Python environment `SidecarScorer` is configured to
+# spawn (see README.md in this directory).
+torch==2.8.*
+torchvision==0.23.*
+transformers
+accelerate
+qwen-vl-utils
+pillow
