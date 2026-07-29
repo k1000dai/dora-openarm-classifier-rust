@@ -31,3 +31,4 @@
 
 pub mod median;
 pub mod position;
+pub mod verdict;
