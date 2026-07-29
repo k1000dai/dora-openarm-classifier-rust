@@ -34,4 +34,5 @@ pub mod config;
 pub mod median;
 pub mod position;
 pub mod ratelimit;
+pub mod scorer;
 pub mod verdict;
